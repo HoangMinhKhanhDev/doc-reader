@@ -471,7 +471,7 @@ body:not(.reader-open) #content { background: transparent; padding: 0; }
 #libSearch:focus { outline: none; background: var(--surface); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 45%, transparent); }
 #libSearch::placeholder { color: var(--muted); }
 .cont-card .thumb { border-radius: 12px; }
-.recent-list.gridmode { display: block; columns: 174px; column-gap: 18px; border-top: none; }
+.recent-list.gridmode { display: block; columns: 2; column-gap: 16px; border-top: none; }
 .recent-list.gridmode li {
   display: block; align-items: stretch; gap: 0;
   margin: 0 0 20px; padding: 0; border-bottom: none;
@@ -672,3 +672,6 @@ body.reader-open #viewMenu { top: 76px; }
 
 .wmf-ph span { white-space: nowrap; }
 .wmf-ph:not(.tall) { min-height: 22px; box-sizing: border-box; }
+
+@media (min-width: 640px) { .recent-list.gridmode { columns: 3; } }
+@media (min-width: 1024px) { .recent-list.gridmode { columns: 4; } }

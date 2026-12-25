@@ -1,4 +1,4 @@
-const CACHE = "docreader-v-330bad79eb25";
+const CACHE = "docreader-v-9a4017bc4e75";
 const PRECACHE = ["./", "./index.html", "./styles.css", "./app.js", "./doccore.js", "./doccore_bg.wasm", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./favicon.ico", "./logo-symbol.png", "./apple-touch-icon.png", "./vendor/pdfjs/pdf.mjs", "./vendor/pdfjs/pdf.worker.mjs", "./samples/sample-math.docx", "./samples/sample.csv", "./samples/sample.docx", "./samples/sample.epub", "./samples/sample.md", "./samples/sample.odt", "./samples/sample.pdf", "./samples/sample.pptx", "./samples/sample.rtf", "./samples/sample.txt", "./samples/sample.xlsx"];
 self.addEventListener("install", (e) => {
   e.waitUntil(

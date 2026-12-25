@@ -1,0 +1,34 @@
+ĐỌC TÀI LIỆU (PLATFORM) — ĐƯA LÊN GITHUB PAGES ĐỂ CÀI NHƯ APP
+================================================================
+File zip này chứa sẵn toàn bộ ứng dụng ở thư mục gốc. Bạn chỉ cần:
+
+1. Vào github.com, đăng nhập, bấm dấu + → "New repository".
+   - Đặt tên repo, ví dụ: doc-reader
+   - Chọn Public → "Create repository".
+
+2. Trong repo vừa tạo: Add file → Upload files.
+   - Giải nén file zip này trên máy tính.
+   - Kéo TẤT cả file và thư mục trong zip vào vùng upload
+     (giữ nguyên thư mục con "vendor" và "samples").
+   - Bấm "Commit changes".
+
+3. Vào Settings → Pages.
+   - Mục "Build and deployment": Source = "Deploy from a branch".
+   - Branch = "main", thư mục = "/ (root)" → Save.
+
+4. Chờ 1–2 phút, GitHub hiện đường link kiểu:
+      https://<tên-của-bạn>.github.io/doc-reader/
+   Đây chính là địa chỉ ứng dụng của bạn.
+
+5. Gửi đường link đó cho người khác. Trên điện thoại, họ mở link
+   bằng Chrome (Android):
+   - Bấm nút "Cài app" trong ứng dụng, hoặc menu ⋮ → "Cài đặt
+     ứng dụng" / "Thêm vào màn hình chính".
+   - iPhone (Safari): Chia sẻ → "Thêm vào màn hình chính".
+   Sau lần mở đầu, ứng dụng chạy hoàn toàn offline (kể cả PDF).
+
+CẬP NHẬT SAU NÀY: upload lại các file mới đè lên repo
+(Add file → Upload files → Commit changes). Người dùng cũ mở lại
+app là tự nhận bản mới, không phải cài lại.
+
+LƯU Ý: đừng xóa repo hay đổi tên repo, đường link sẽ thay đổi.

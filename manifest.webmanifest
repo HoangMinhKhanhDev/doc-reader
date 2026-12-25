@@ -1,0 +1,33 @@
+{
+  "name": "Đọc Tài Liệu",
+  "short_name": "Đọc Tài Liệu",
+  "description": "Trình đọc tài liệu nhẹ cho PDF, Word, Excel, PowerPoint, EPUB và văn bản — chạy offline sau lần tải đầu.",
+  "lang": "vi",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fafaf8",
+  "theme_color": "#211f1c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "categories": ["productivity", "utilities"],
+  "file_handlers": [
+    {
+      "action": ".",
+      "launch_type": "single-client",
+      "accept": {
+        "application/pdf": [".pdf"],
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document": [".docx"],
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": [".xlsx", ".xlsm"],
+        "application/vnd.openxmlformats-officedocument.presentationml.presentation": [".pptx"],
+        "application/epub+zip": [".epub"],
+        "text/plain": [".txt"],
+        "text/markdown": [".md"],
+        "text/csv": [".csv"]
+      }
+    }
+  ]
+}
